@@ -1,0 +1,8 @@
+Branza|Cheese|Produs alimentar obținut prin coagularea și prelucrarea laptelui.
+Vaca|Cow|Animal domestic din specia bovinelor, femela taurului.
+Carte|Book|Scriere cu un anumit subiect, tipărită și legată sau broșată în volum.
+Sarpe|Snake|Ordin de reptile (veninoase și neveninoase) lipsite de membre, cu corpul cilindric, adaptate la târâre prin mișcări ondulatorii.
+Aripa|Wing|Organ al păsărilor, al unor insecte și al unor mamifere, care servește la zbor; la păsări reprezintă o modificare a membrelor anterioare și este acoperită cu pene, iar la insecte este formată din chitină sau dintr-o membrană transparentă.
+Birou|Desk|Masă de scris (cu sertare și compartimente pentru hârtii, acte etc.).
+Topor|Axe|Unealtă pentru tăiat copaci, pentru despicat lemne etc., formată dintr-un corp de oțel cu tăiș la un capăt și cu un orificiu la partea opusă, în care se fixează o coadă de lemn tare.
+Floare|Flower|Parte a plantei care cuprinde organele de reproducere sexuată și care are de obicei o corolă frumoasă și variat colorată.
